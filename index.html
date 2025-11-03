@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Máquinas Donini — Catálogo</title>
+
+  <!-- Bootstrap CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background:#001f3f;">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="imagens/Logo-Donini.jpg" alt="Donini" class="logo-donini">
+        <span>Máquinas Donini</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="menuNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero text-center d-flex align-items-center justify-content-center">
+    <div class="container">
+      <h1 class="display-5 text-white">Máquinas Donini</h1>
+      <p class="lead text-light">Tratores seminovos e implementos agrícolas novos — Palmitos / SC</p>
+      <a href="#catalogo" class="btn btn-light">Ver catálogo</a>
+    </div>
+  </header>
+
+  <!-- CATÁLOGO -->
+  <main id="catalogo" class="container my-5">
+    <h2 class="text-center mb-4">Catálogo de Produtos</h2>
+    <div class="row g-4">
+
+      <!-- 1 Valtra A114 (usado) -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/valtra-a114.jpg" class="card-img-top" alt="Valtra A114">
+          <div class="card-body">
+            <h5 class="card-title">Trator Valtra A114 <span class="badge bg-warning text-dark">Usado</span></h5>
+            <p class="card-text">Trator robusto e econômico. Clique para ver detalhes.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-valtra-a114">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 Valtra A850 (usado) -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/Trator usado A 850 com conhcha da tatu usado.jpg" class="card-img-top" alt="Valtra A850">
+          <div class="card-body">
+            <h5 class="card-title">Trator Valtra A850 <span class="badge bg-warning text-dark">Usado</span></h5>
+            <p class="card-text">Com concha Tatu — pronto para trabalho. Clique para detalhes.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-valtra-a850">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Plantadeira Vence Tudo -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/Plantadeira vence tudo 7040.jpg" class="card-img-top" alt="Plantadeira Vence Tudo 7040">
+          <div class="card-body">
+            <h5 class="card-title">Plantadeira Vence Tudo 7040</h5>
+            <p class="card-text">Implemento novo para plantio de precisão.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-plantadeira-7040">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Batedor de Cama -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/Batedor de cama.png" class="card-img-top" alt="Batedor de Cama">
+          <div class="card-body">
+            <h5 class="card-title">Batedor de Cama Schemaq</h5>
+            <p class="card-text">Equipamento para manejo de cama de aviário.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-batedor-cama">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Pulverizador 800L -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/PULVERIZADOR-800L-PANTER.webp" class="card-img-top" alt="Pulverizador 800L Panter">
+          <div class="card-body">
+            <h5 class="card-title">Pulverizador 800L Panter</h5>
+            <p class="card-text">Tanque 800 L, barras dobráveis e bomba potente.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-pulverizador-800l">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Carreta 7T -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/Carreta_cacamba_7T_Triton.png" class="card-img-top" alt="Carreta Caçamba 7T Triton">
+          <div class="card-body">
+            <h5 class="card-title">Carreta Caçamba 7T Triton</h5>
+            <p class="card-text">Capacidade 7 toneladas, estrutura reforçada.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-carreta-7t">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 Carreta 10T -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/Carreta_cacamba_10T_Triton.png" class="card-img-top" alt="Carreta Caçamba 10T Triton">
+          <div class="card-body">
+            <h5 class="card-title">Carreta Caçamba 10T Triton</h5>
+            <p class="card-text">Modelo para grandes cargas — alta estabilidade.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-carreta-10t">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 Carreta tampas laterais -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/Carreta_tampas_laterais_7T_Triton.png" class="card-img-top" alt="Carreta tampas laterais">
+          <div class="card-body">
+            <h5 class="card-title">Carreta com Tampas Laterais 7T</h5>
+            <p class="card-text">Laterais removíveis, versátil para grãos.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-carreta-tampas">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 Fertilance 8T -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/fertilance_8T_Triton.png" class="card-img-top" alt="Fertilance 8T Triton">
+          <div class="card-body">
+            <h5 class="card-title">Distribuidor Fertilance 8T Triton</h5>
+            <p class="card-text">Alta capacidade e dosagem precisa.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-fertilance-8t">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10 Fertilance 650 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/Fertilance_650_Triton.png" class="card-img-top" alt="Fertilance 650 Triton">
+          <div class="card-body">
+            <h5 class="card-title">Distribuidor Fertilance 650 Triton</h5>
+            <p class="card-text">Modelo compacto para propriedades médias.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-fertilance-650">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 11 Rotax Duplo 1500 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/rotax_duplo_1500_triton.png" class="card-img-top" alt="Rotax Duplo 1500 Triton">
+          <div class="card-body">
+            <h5 class="card-title">Rotax Duplo 1500 Triton</h5>
+            <p class="card-text">Precisão e distribuição homogênea.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-rotax-1500">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 12 Grade aradora 18 discos -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="imagens/grade_aradora_18_discos_Tatu.jpg" class="card-img-top" alt="Grade Aradora 18 Discos">
+          <div class="card-body">
+            <h5 class="card-title">Grade Aradora 18 Discos Tatu</h5>
+            <p class="card-text">Desempenho e durabilidade para preparo do solo.</p>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modal-grade-18discos">Ver
+              detalhes</button>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- row -->
+  </main>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="py-5 bg-primary text-white">
+    <div class="container text-center">
+      <h2>Sobre a Máquinas Donini</h2>
+      <p>Avenida Brasil, nº 1234 — Palmitos / SC. Especializados em tratores Valtra seminovos e implementos novos.</p>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section class="py-4 bg-light">
+    <div class="container text-center">
+      <h3>Onde Estamos</h3>
+      <div class="ratio ratio-16x9 shadow rounded-3 overflow-hidden">
+        <iframe src="https://www.google.com/maps?q=Avenida%20Brasil%201234%20Palmitos%20SC&output=embed"
+          style="border:0" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO & WHATSAPP FLUTUANTE -->
+  <section id="contato" class="py-4 bg-white text-center">
+    <div class="container">
+      <p>📞 <a href="https://wa.me/5549991092807" class="text-decoration-none">WhatsApp (49) 99109-2807</a></p>
+      <p>✉️ contato@maquinasdonini.com.br</p>
+    </div>
+  </section>
+
+  <a href="https://wa.me/5549991092807" class="whatsapp-float" target="_blank" aria-label="WhatsApp Donini">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <footer class="py-3 bg-dark text-white text-center">
+    © 2025 Máquinas Donini — Avenida Brasil, nº 1234 — Palmitos / SC
+  </footer>
+
+  <!-- ========== MODAIS (detalhes dos produtos) ========== -->
+  <!-- Modal template: logo, imagem, specs, WhatsApp -->
+  <!-- Modal Valtra A114 -->
+  <div class="modal fade" id="modal-valtra-a114" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Trator Valtra A114 — Usado</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/valtra-a114.jpg" class="img-fluid rounded" alt=""></div>
+            <div class="col-md-6">
+              <h5>Especificações técnicas</h5>
+              <ul>
+                <li>Potência: 115 cv</li>
+                <li>Motor AGCO Sisu Power 4.4L turbo</li>
+                <li>Transmissão: 12x12 (varia por versão)</li>
+                <li>Tração: 4x4</li>
+                <li>Capacidade hidráulica: ~45 L/min</li>
+                <li>Horas de uso: 3500</li>
+              </ul>
+              <p>Trator revisado e pronto para uso — ideal para preparo de solo, plantio e transporte.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20tenho%20interesse%20no%20Valtra%20A114."> <i
+                  class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Valtra A850 -->
+  <div class="modal fade" id="modal-valtra-a850" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Trator Valtra A850 — Usado</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/Trator usado A 850 com conhcha da tatu usado.jpg"
+                class="img-fluid rounded" alt=""></div>
+            <div class="col-md-6">
+              <h5>Especificações técnicas</h5>
+              <ul>
+                <li>Potência: ~85 cv</li>
+                <li>Motor: AGCO Sisu Power 320 DS turbodiesel (3 cilindros)</li>
+                <li>Transmissão: 8F x 4R (varia por versão)</li>
+                <li>Tração: 4x4</li>
+                <li>Capacidade de elevação: até ~3.860 kg (dependendo da versão)</li>
+              </ul>
+              <p>Versátil e revisado — ideal para movimentação de materiais e serviços gerais.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20tenho%20interesse%20no%20Valtra%20A850."> <i
+                  class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Plantadeira 7040 -->
+  <div class="modal fade" id="modal-plantadeira-7040" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Plantadeira Vence Tudo 7040</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/Plantadeira vence tudo 7040.jpg" class="img-fluid rounded" alt="">
+            </div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Linhas: 9 a 13 (configurável)</li>
+                <li>Dosadores mecânicos de precisão</li>
+                <li>Caixas de sementes e adubo de alta capacidade</li>
+                <li>Chassi reforçado</li>
+              </ul>
+              <p>Plantadeira confiável para soja, milho e feijão — alta uniformidade de plantio.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20tenho%20interesse%20na%20Plantadeira%207040."> <i
+                  class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Batedor de Cama -->
+  <div class="modal fade" id="modal-batedor-cama" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Batedor de Cama Schemaq</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/Batedor de cama.png" class="img-fluid rounded" alt=""></div>
+            <div class="col-md-6">
+              <h5>Especificações (exemplo)</h5>
+              <ul>
+                <li>Largura de trabalho: 1,5 m</li>
+                <li>Potência requerida: ~45 cv</li>
+                <li>Peso aproximado: ~340 kg</li>
+                <li>Rotação TDP: 540 rpm</li>
+              </ul>
+              <p>Ideal para revolver e aerar a cama de aviários, melhorando sanidade e reutilização do material
+                orgânico.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20o%20Batedor%20de%20Cama.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Pulverizador -->
+  <div class="modal fade" id="modal-pulverizador-800l" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Pulverizador 800L Panter</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/PULVERIZADOR-800L-PANTER.webp" class="img-fluid rounded" alt="">
+            </div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Capacidade: 800 L</li>
+                <li>Barras: 12–16 m</li>
+                <li>Bomba: pistão / membrana</li>
+              </ul>
+              <p>Versátil e de fácil manutenção — ideal para aplicações precisas.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20o%20Pulverizador%20800L.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Carreta 7T -->
+  <div class="modal fade" id="modal-carreta-7t" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Carreta Caçamba 7T Triton</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/Carreta_cacamba_7T_Triton.png" class="img-fluid rounded" alt="">
+            </div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Capacidade: 7 toneladas</li>
+                <li>Basculante, estrutura reforçada</li>
+              </ul>
+              <p>Perfeita para transporte e descarga rápida de materiais agrícolas.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20a%20Carreta%207T.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Carreta 10T -->
+  <div class="modal fade" id="modal-carreta-10t" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Carreta_cacamba_10T_Triton.png" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Carreta Caçamba 10T Triton</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/Carreta_cacamba_10T_Triton.png" class="img-fluid rounded" alt="">
+            </div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Capacidade: 10 toneladas</li>
+                <li>Estrutura reforçada</li>
+              </ul>
+              <p>Projetada para cargas pesadas com segurança e estabilidade.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20a%20Carreta%2010T.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Carreta tampas -->
+  <div class="modal fade" id="modal-carreta-tampas" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Carreta com Tampas Laterais 7T</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/Carreta_tampas_laterais_7T_Triton.png" class="img-fluid rounded"
+                alt=""></div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Laterais removíveis</li>
+                <li>Basculante hidráulico</li>
+              </ul>
+              <p>Ótima para transporte de grãos e cargas que precisam de proteção lateral.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20a%20Carreta%20com%20tampas.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Fertilance 8T -->
+  <div class="modal fade" id="modal-fertilance-8t" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Distribuidor Fertilance 8T Triton</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/fertilance_8T_Triton.png" class="img-fluid rounded" alt=""></div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Capacidade 8.000 L</li>
+                <li>Dosagem hidráulica</li>
+              </ul>
+              <p>Alta capacidade para grandes cultivos.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20o%20Fertilance%208T.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Fertilance 650 -->
+  <div class="modal fade" id="modal-fertilance-650" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Distribuidor Fertilance 650 Triton</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/Fertilance_650_Triton.png" class="img-fluid rounded" alt=""></div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Capacidade 650 L</li>
+                <li>Engate 3 pontos</li>
+              </ul>
+              <p>Compacto e eficiente para propriedades médias.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20o%20Fertilance%20650.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Rotax 1500 -->
+  <div class="modal fade" id="modal-rotax-1500" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Rotax Duplo 1500 Triton</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/rotax_duplo_1500_triton.png" class="img-fluid rounded" alt=""></div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>Capacidade 1500 kg</li>
+                <li>Distribuição dupla por eixo</li>
+              </ul>
+              <p>Distribuidor confiável para aplicação homogênea.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20o%20Rotax%201500.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Grade 18 discos -->
+  <div class="modal fade" id="modal-grade-18discos" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#001f3f;color:#fff">
+          <img src="imagens/Logo-Donini.jpg" alt="Logo" style="height:42px;margin-right:12px">
+          <h5 class="modal-title">Grade Aradora 18 Discos Tatu</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-6"><img src="imagens/grade_aradora_18_discos_Tatu.jpg" class="img-fluid rounded" alt="">
+            </div>
+            <div class="col-md-6">
+              <h5>Especificações</h5>
+              <ul>
+                <li>18 discos</li>
+                <li>Regulagem hidráulica disponível</li>
+              </ul>
+              <p>Excelente para preparo de solo e destorroamento.</p>
+              <a class="btn btn-success" target="_blank" rel="noopener"
+                href="https://wa.me/5549991092807?text=Olá%20Donini,%20quero%20informações%20sobre%20a%20Grade%2018%20discos.">
+                <i class="bi bi-whatsapp"></i> Enviar WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
